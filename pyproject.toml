@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blacklist-nemesis"
+version = "0.7.0"
+license = "MIT"
+readme = "README.md"
+authors = [{name = "raymondred"}]
+description = "Blacklist sunucusu için özel arşiv asistanının temeli"
+requires-python = ">=3.11"
+dependencies = ["discord.py==2.7.1", "python-dotenv>=1.1,<2"]
+
+[tool.setuptools.packages.find]
+include = ["nemesis*"]
